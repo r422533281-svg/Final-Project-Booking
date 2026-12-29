@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #007343;
+  color: white;
+  padding: 15px;
+}
+
+main {
+  max-width: 750px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.steps { margin-bottom: 20px; color: gray; }
+.steps .active { color: #00734d; font-weight: bold; }
+.hide { display: none; }
+
+.box-list, .slots-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 15px 0;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 200px;
+  border-radius: 6px;
+}
+
+button {
+  background: #007351;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.back { background: #666; }
+
+/* ألوان الفترات */
+.free { background: #d8f3dc; color: #1b4332; border: 1px solid #1b4332; }
+.booked { background: #ffccd5; color: #800f2f; border: 1px solid #800f2f; cursor: not-allowed; }
+.break { width: 100%; background: #fff3cd; padding: 8px; font-weight: bold; }
+
+form {
+  max-width: 400px;
+  margin: 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input { padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>حجز مواعيد المناقشة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2>نظام حجز مواعيد مناقشة المشاريع النهائية</h2>
+  </header>
+
+  <main>
+    <!-- شريط المراحل -->
+    <div class="steps">
+      <span id="st1" class="active">1. المساق</span> |
+      <span id="st2">2. المحاضر</span> |
+      <span id="st3">3. اليوم</span> |
+      <span id="st4">4. الموعد</span>
+    </div>
+
+    <!-- المرحلة 1 -->
+    <section id="step1">
+      <h3>اختر المساق:</h3>
+      <div id="courses" class="box-list"></div>
+    </section>
+
+    <!-- المرحلة 2 -->
+    <section id="step2" class="hide">
+      <h3>اختر المحاضر:</h3>
+      <p id="course-info"></p>
+      <div id="lecturers" class="box-list"></div>
+      <button onclick="showStep(1)" class="back">رجوع</button>
+    </section>
+
+    <!-- المرحلة 3 -->
+    <section id="step3" class="hide">
+      <h3>اختر اليوم:</h3>
+      <p id="lec-info"></p>
+      <div id="days" class="box-list"></div>
+      <button onclick="showStep(2)" class="back">رجوع</button>
+    </section>
+
+    <!-- المرحلة 4 -->
+    <section id="step4" class="hide">
+      <h3>اختر الفترة وسجّل بياناتك:</h3>
+      <p id="day-info"></p>
+
+      <div id="slots" class="slots-list"></div>
+
+      <form id="bookingForm" class="hide" onsubmit="saveBooking(event)">
+        <h4>نموذج بيانات الطالب</h4>
+        <input type="text" id="slotInput" readonly>
+        <input type="text" id="name" placeholder="الاسم الكامل" required minlength="3" maxlength="100">
+        <input type="text" id="stdId" placeholder="الرقم الجامعي (8 أرقام)" required maxlength="8">
+        <input type="email" id="email" placeholder="البريد الإلكتروني" required maxlength="100">
+        <input type="text" id="project" placeholder="عنوان المشروع" required minlength="5" maxlength="100">
+        <p id="msg"></p>
+        <button type="submit">تأكيد الحجز</button>
+      </form>
+
+      <br>
+      <button onclick="showStep(3)" class="back">رجوع</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
